@@ -1,0 +1,122 @@
+[
+ {
+  "subject": "Sora",
+  "predicate": "age_group",
+  "statement": "Sora は高校2年生である",
+  "quote": "Sora は高校2年生である"
+ },
+ {
+  "subject": "Sora",
+  "predicate": "city",
+  "statement": "Sora は札幌に住んでいる",
+  "quote": "Sora は札幌に住んでいる"
+ },
+ {
+  "subject": "Rin",
+  "predicate": "club",
+  "statement": "Rin は天文部に所属している",
+  "quote": "Rin は天文部に所属している"
+ },
+ {
+  "subject": "Rin",
+  "predicate": "score",
+  "statement": "Rin の数学の点数は 88 点である",
+  "quote": "Rin の数学の点数は 88 点である"
+ },
+ {
+  "subject": "Kai",
+  "predicate": "pet",
+  "statement": "Kai は猫を2匹飼っている",
+  "quote": "Kai は猫を2匹飼っている"
+ },
+ {
+  "subject": "Kai",
+  "predicate": "commute",
+  "statement": "Kai の通学時間は 40 分である",
+  "quote": "Kai の通学時間は 40 分である"
+ },
+ {
+  "subject": "Mei",
+  "predicate": "instrument",
+  "statement": "Mei はピアノを10年続けている",
+  "quote": "Mei はピアノを10年続けている"
+ },
+ {
+  "subject": "Mei",
+  "predicate": "exam",
+  "statement": "Mei の試験は 2027年2月14日である",
+  "quote": "Mei の試験は 2027年2月14日である"
+ },
+ {
+  "subject": "Ren",
+  "predicate": "job",
+  "statement": "Ren は書店でアルバイトをしている",
+  "quote": "Ren は書店でアルバイトをしている"
+ },
+ {
+  "subject": "Ren",
+  "predicate": "savings",
+  "statement": "Ren の貯金目標は 30000 円である",
+  "quote": "Ren の貯金目標は 30000 円である"
+ },
+ {
+  "subject": "Aoi",
+  "predicate": "hobby",
+  "statement": "Aoi の趣味は写真撮影である",
+  "quote": "Aoi の趣味は写真撮影である"
+ },
+ {
+  "subject": "Aoi",
+  "predicate": "camera",
+  "statement": "Aoi のカメラは中古で買ったものである",
+  "quote": "Aoi のカメラは中古で買ったものである"
+ },
+ {
+  "subject": "Yui",
+  "predicate": "language",
+  "statement": "Yui はフランス語を勉強している",
+  "quote": "Yui はフランス語を勉強している"
+ },
+ {
+  "subject": "Yui",
+  "predicate": "trip",
+  "statement": "Yui の旅行先は京都である",
+  "quote": "Yui の旅行先は京都である"
+ },
+ {
+  "subject": "Sota",
+  "predicate": "sport",
+  "statement": "Sota は水泳部で平泳ぎを担当している",
+  "quote": "Sota は水泳部で平泳ぎを担当している"
+ },
+ {
+  "subject": "Sota",
+  "predicate": "record",
+  "statement": "Sota の記録は 100m を 75 秒である",
+  "quote": "Sota の記録は 100m を 75 秒である"
+ },
+ {
+  "subject": "Hina",
+  "predicate": "food",
+  "statement": "Hina は辛い料理が苦手である",
+  "quote": "Hina は辛い料理が苦手である"
+ },
+ {
+  "subject": "Hina",
+  "predicate": "allergy_note",
+  "statement": "Hina はそばを食べられない",
+  "quote": "Hina はそばを食べられない"
+ },
+ {
+  "subject": "Daichi",
+  "predicate": "game",
+  "statement": "Daichi はチェスが得意である",
+  "quote": "Daichi はチェスが得意である"
+ },
+ {
+  "subject": "Daichi",
+  "predicate": "rank",
+  "statement": "Daichi のチェスの段位は初段である",
+  "quote": "Daichi のチェスの段位は初段である"
+ }
+]

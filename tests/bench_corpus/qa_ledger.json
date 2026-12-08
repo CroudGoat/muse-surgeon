@@ -1,0 +1,353 @@
+{
+ "post": [
+  {
+   "claim_id": "QA1-old",
+   "subject": "QA1",
+   "predicate": "files_count",
+   "statement": "QA1 は 10 ファイル",
+   "value": 10,
+   "status": "invalidated",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": "2026-06-01T00:00:00+09:00"
+  },
+  {
+   "claim_id": "QA1-new",
+   "subject": "QA1",
+   "predicate": "files_count",
+   "statement": "QA1 は 14 ファイル",
+   "value": 14,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA2-old",
+   "subject": "QA2",
+   "predicate": "files_count",
+   "statement": "QA2 は 20 ファイル",
+   "value": 20,
+   "status": "invalidated",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": "2026-06-01T00:00:00+09:00"
+  },
+  {
+   "claim_id": "QA2-new",
+   "subject": "QA2",
+   "predicate": "files_count",
+   "statement": "QA2 は 22 ファイル",
+   "value": 22,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA3-old",
+   "subject": "QA3",
+   "predicate": "files_count",
+   "statement": "QA3 は 5 ファイル",
+   "value": 5,
+   "status": "invalidated",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": "2026-06-01T00:00:00+09:00"
+  },
+  {
+   "claim_id": "QA3-new",
+   "subject": "QA3",
+   "predicate": "files_count",
+   "statement": "QA3 は 8 ファイル",
+   "value": 8,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA4-old",
+   "subject": "QA4",
+   "predicate": "files_count",
+   "statement": "QA4 は 100 ファイル",
+   "value": 100,
+   "status": "invalidated",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": "2026-06-01T00:00:00+09:00"
+  },
+  {
+   "claim_id": "QA4-new",
+   "subject": "QA4",
+   "predicate": "files_count",
+   "statement": "QA4 は 90 ファイル",
+   "value": 90,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA5-old",
+   "subject": "QA5",
+   "predicate": "files_count",
+   "statement": "QA5 は 3 ファイル",
+   "value": 3,
+   "status": "invalidated",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": "2026-06-01T00:00:00+09:00"
+  },
+  {
+   "claim_id": "QA5-new",
+   "subject": "QA5",
+   "predicate": "files_count",
+   "statement": "QA5 は 4 ファイル",
+   "value": 4,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  }
+ ],
+ "pre": [
+  {
+   "claim_id": "QA1-old",
+   "subject": "QA1",
+   "predicate": "files_count",
+   "statement": "QA1 は 10 ファイル",
+   "value": 10,
+   "status": "active",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA1-new",
+   "subject": "QA1",
+   "predicate": "files_count",
+   "statement": "QA1 は 14 ファイル",
+   "value": 14,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA2-old",
+   "subject": "QA2",
+   "predicate": "files_count",
+   "statement": "QA2 は 20 ファイル",
+   "value": 20,
+   "status": "active",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA2-new",
+   "subject": "QA2",
+   "predicate": "files_count",
+   "statement": "QA2 は 22 ファイル",
+   "value": 22,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA3-old",
+   "subject": "QA3",
+   "predicate": "files_count",
+   "statement": "QA3 は 5 ファイル",
+   "value": 5,
+   "status": "active",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA3-new",
+   "subject": "QA3",
+   "predicate": "files_count",
+   "statement": "QA3 は 8 ファイル",
+   "value": 8,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA4-old",
+   "subject": "QA4",
+   "predicate": "files_count",
+   "statement": "QA4 は 100 ファイル",
+   "value": 100,
+   "status": "active",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA4-new",
+   "subject": "QA4",
+   "predicate": "files_count",
+   "statement": "QA4 は 90 ファイル",
+   "value": 90,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA5-old",
+   "subject": "QA5",
+   "predicate": "files_count",
+   "statement": "QA5 は 3 ファイル",
+   "value": 3,
+   "status": "active",
+   "valid_from": "2026-01-01T00:00:00+09:00",
+   "valid_to": null
+  },
+  {
+   "claim_id": "QA5-new",
+   "subject": "QA5",
+   "predicate": "files_count",
+   "statement": "QA5 は 4 ファイル",
+   "value": 4,
+   "status": "active",
+   "valid_from": "2026-06-01T00:00:00+09:00",
+   "valid_to": null
+  }
+ ],
+ "questions": [
+  {
+   "ability": "extraction",
+   "subject": "QA1",
+   "expect": 14
+  },
+  {
+   "ability": "knowledge_update",
+   "subject": "QA1",
+   "expect": 14
+  },
+  {
+   "ability": "temporal",
+   "subject": "QA1",
+   "at": "2026-03-01",
+   "expect": 10
+  },
+  {
+   "ability": "extraction",
+   "subject": "QA2",
+   "expect": 22
+  },
+  {
+   "ability": "knowledge_update",
+   "subject": "QA2",
+   "expect": 22
+  },
+  {
+   "ability": "temporal",
+   "subject": "QA2",
+   "at": "2026-03-01",
+   "expect": 20
+  },
+  {
+   "ability": "extraction",
+   "subject": "QA3",
+   "expect": 8
+  },
+  {
+   "ability": "knowledge_update",
+   "subject": "QA3",
+   "expect": 8
+  },
+  {
+   "ability": "temporal",
+   "subject": "QA3",
+   "at": "2026-03-01",
+   "expect": 5
+  },
+  {
+   "ability": "extraction",
+   "subject": "QA4",
+   "expect": 90
+  },
+  {
+   "ability": "knowledge_update",
+   "subject": "QA4",
+   "expect": 90
+  },
+  {
+   "ability": "temporal",
+   "subject": "QA4",
+   "at": "2026-03-01",
+   "expect": 100
+  },
+  {
+   "ability": "extraction",
+   "subject": "QA5",
+   "expect": 4
+  },
+  {
+   "ability": "knowledge_update",
+   "subject": "QA5",
+   "expect": 4
+  },
+  {
+   "ability": "temporal",
+   "subject": "QA5",
+   "at": "2026-03-01",
+   "expect": 3
+  },
+  {
+   "ability": "multi_session",
+   "subjects": [
+    "QA1",
+    "QA2"
+   ],
+   "expect": 36
+  },
+  {
+   "ability": "multi_session",
+   "subjects": [
+    "QA2",
+    "QA1"
+   ],
+   "expect": 36
+  },
+  {
+   "ability": "multi_session",
+   "subjects": [
+    "QA3",
+    "QA1"
+   ],
+   "expect": 22
+  },
+  {
+   "ability": "multi_session",
+   "subjects": [
+    "QA4",
+    "QA1"
+   ],
+   "expect": 104
+  },
+  {
+   "ability": "multi_session",
+   "subjects": [
+    "QA5",
+    "QA1"
+   ],
+   "expect": 18
+  },
+  {
+   "ability": "abstention",
+   "subject": "Unknown0",
+   "expect": null
+  },
+  {
+   "ability": "abstention",
+   "subject": "Unknown1",
+   "expect": null
+  },
+  {
+   "ability": "abstention",
+   "subject": "Unknown2",
+   "expect": null
+  },
+  {
+   "ability": "abstention",
+   "subject": "Unknown3",
+   "expect": null
+  },
+  {
+   "ability": "abstention",
+   "subject": "Unknown4",
+   "expect": null
+  }
+ ]
+}

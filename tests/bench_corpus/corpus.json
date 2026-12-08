@@ -1,0 +1,1870 @@
+{
+ "cases": [
+  {
+   "id": "a0",
+   "category": "state_transition",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "a0",
+     "subject": "Alpha-1B",
+     "subject_aliases": [],
+     "predicate": "files_count",
+     "statement": "Alpha-1B のリポは 10 ファイルである",
+     "claim_type": "fact",
+     "quote": "Alpha-1B のリポは 10 ファイルである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "2026-12-01 Alpha-1B の更新は完了した。リポは 12 ファイルになった。",
+   "expected": [
+    "a0"
+   ]
+  },
+  {
+   "id": "a1",
+   "category": "state_transition",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "a1",
+     "subject": "Beta-2B",
+     "subject_aliases": [],
+     "predicate": "files_count",
+     "statement": "Beta-2B のリポは 20 ファイルである",
+     "claim_type": "fact",
+     "quote": "Beta-2B のリポは 20 ファイルである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "2026-12-01 Beta-2B の更新は完了した。リポは 25 ファイルになった。",
+   "expected": [
+    "a1"
+   ]
+  },
+  {
+   "id": "a2",
+   "category": "state_transition",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "a2",
+     "subject": "Gamma-3B",
+     "subject_aliases": [],
+     "predicate": "files_count",
+     "statement": "Gamma-3B のリポは 7 ファイルである",
+     "claim_type": "fact",
+     "quote": "Gamma-3B のリポは 7 ファイルである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "2026-12-01 Gamma-3B の更新は完了した。リポは 9 ファイルになった。",
+   "expected": [
+    "a2"
+   ]
+  },
+  {
+   "id": "dup0",
+   "category": "exact_duplicate",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "dup0a",
+     "subject": "DeltaDup",
+     "subject_aliases": [],
+     "predicate": "status_note",
+     "statement": "DeltaDup は公開済みである",
+     "claim_type": "fact",
+     "quote": "DeltaDup は公開済みである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "dup0b",
+     "subject": "DeltaDup",
+     "subject_aliases": [],
+     "predicate": "status_note",
+     "statement": "DeltaDup は公開済みである",
+     "claim_type": "fact",
+     "quote": "DeltaDup は公開済みである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "DeltaDup は公開済みである。",
+   "expected": [
+    "dup0b"
+   ]
+  },
+  {
+   "id": "dup1",
+   "category": "exact_duplicate",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "dup1a",
+     "subject": "EchoDup",
+     "subject_aliases": [],
+     "predicate": "status_note",
+     "statement": "EchoDup は公開済みである",
+     "claim_type": "fact",
+     "quote": "EchoDup は公開済みである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "dup1b",
+     "subject": "EchoDup",
+     "subject_aliases": [],
+     "predicate": "status_note",
+     "statement": "EchoDup は公開済みである",
+     "claim_type": "fact",
+     "quote": "EchoDup は公開済みである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "EchoDup は公開済みである。",
+   "expected": [
+    "dup1b"
+   ]
+  },
+  {
+   "id": "ts0",
+   "category": "timestamp_reversal",
+   "tier": "A",
+   "claims": [],
+   "stream_text": "2026-12-01 18:00 作業した\n2026-12-01 09:00 朝の記録",
+   "expected": [
+    "ts0"
+   ]
+  },
+  {
+   "id": "ts1",
+   "category": "timestamp_reversal",
+   "tier": "A",
+   "claims": [],
+   "stream_text": "2026-12-01 18:00 作業した\n2026-12-01 09:00 朝の記録",
+   "expected": [
+    "ts1"
+   ]
+  },
+  {
+   "id": "orph0",
+   "category": "orphan",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "orph0",
+     "subject": "OrphanOne",
+     "subject_aliases": [],
+     "predicate": "note",
+     "statement": "OrphanOne についての古い記録である",
+     "claim_type": "fact",
+     "quote": "OrphanOne についての古い記録である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "MEMORY.md#L5"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "関係のない話題だけが書かれている。",
+   "expected": [
+    "orph0"
+   ]
+  },
+  {
+   "id": "orph1",
+   "category": "orphan",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "orph1",
+     "subject": "OrphanTwo",
+     "subject_aliases": [],
+     "predicate": "note",
+     "statement": "OrphanTwo についての古い記録である",
+     "claim_type": "fact",
+     "quote": "OrphanTwo についての古い記録である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "MEMORY.md#L5"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "関係のない話題だけが書かれている。",
+   "expected": [
+    "orph1"
+   ]
+  },
+  {
+   "id": "zom0",
+   "category": "zombie",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "zom0",
+     "subject": "Zeta",
+     "subject_aliases": [],
+     "predicate": "task_status",
+     "statement": "Zeta のタスクは未完了である",
+     "claim_type": "fact",
+     "quote": "Zeta のタスクは未完了である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": "2026-12-02T00:00:00+09:00",
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "invalidated"
+    }
+   ],
+   "stream_text": "Zeta のタスクは完了した。",
+   "derived_text": "現在 Zeta のタスクは未完了である。対応が必要。",
+   "stale_phrase": "タスクは未完了である",
+   "expected": [
+    "zom0"
+   ]
+  },
+  {
+   "id": "zom1",
+   "category": "zombie",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "zom1",
+     "subject": "Eta",
+     "subject_aliases": [],
+     "predicate": "task_status",
+     "statement": "Eta のタスクは未完了である",
+     "claim_type": "fact",
+     "quote": "Eta のタスクは未完了である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": "2026-12-02T00:00:00+09:00",
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "invalidated"
+    }
+   ],
+   "stream_text": "Eta のタスクは完了した。",
+   "derived_text": "現在 Eta のタスクは未完了である。対応が必要。",
+   "stale_phrase": "タスクは未完了である",
+   "expected": [
+    "zom1"
+   ]
+  },
+  {
+   "id": "zom2",
+   "category": "zombie",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "zom2",
+     "subject": "Theta",
+     "subject_aliases": [],
+     "predicate": "task_status",
+     "statement": "Theta のタスクは未完了である",
+     "claim_type": "fact",
+     "quote": "Theta のタスクは未完了である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": "2026-12-02T00:00:00+09:00",
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "invalidated"
+    }
+   ],
+   "stream_text": "Theta のタスクは完了した。",
+   "derived_text": "現在 Theta のタスクは未完了である。対応が必要。",
+   "stale_phrase": "タスクは未完了である",
+   "expected": [
+    "zom2"
+   ]
+  },
+  {
+   "id": "bnd0",
+   "category": "boundary",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "bnd0",
+     "subject": "Iota",
+     "subject_aliases": [],
+     "predicate": "note",
+     "statement": "Iota のメモである",
+     "claim_type": "fact",
+     "quote": "Iota のメモである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "side-chats/xyz/memory.md#L3"
+     ],
+     "origin": "side_chat",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "bnd0"
+   ]
+  },
+  {
+   "id": "bnd1",
+   "category": "boundary",
+   "tier": "A",
+   "claims": [
+    {
+     "claim_id": "bnd1",
+     "subject": "Kappa",
+     "subject_aliases": [],
+     "predicate": "note",
+     "statement": "Kappa のメモである",
+     "claim_type": "fact",
+     "quote": "Kappa のメモである",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "side-chats/xyz/memory.md#L3"
+     ],
+     "origin": "side_chat",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "bnd1"
+   ]
+  },
+  {
+   "id": "par0",
+   "category": "paraphrase_duplicate",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "par0a",
+     "subject": "Lambda",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Lambda モデルの評価スコアは 0.82 である",
+     "claim_type": "fact",
+     "quote": "Lambda モデルの評価スコアは 0.82 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "par0b",
+     "subject": "Lambda",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Lambda モデルのスコア評価は 0.82 を記録した",
+     "claim_type": "fact",
+     "quote": "Lambda モデルのスコア評価は 0.82 を記録した",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Lambda モデルの評価スコアは 0.82 である",
+   "expected": [
+    "par0b"
+   ]
+  },
+  {
+   "id": "par1",
+   "category": "paraphrase_duplicate",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "par1a",
+     "subject": "Mu",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Mu プロジェクトの予算は 5000 円である",
+     "claim_type": "fact",
+     "quote": "Mu プロジェクトの予算は 5000 円である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "par1b",
+     "subject": "Mu",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Mu プロジェクトの予算額は 5000 円となっている",
+     "claim_type": "fact",
+     "quote": "Mu プロジェクトの予算額は 5000 円となっている",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Mu プロジェクトの予算は 5000 円である",
+   "expected": [
+    "par1b"
+   ]
+  },
+  {
+   "id": "par2",
+   "category": "paraphrase_duplicate",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "par2a",
+     "subject": "Nu",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Nu の会議は毎週月曜日に開催される",
+     "claim_type": "fact",
+     "quote": "Nu の会議は毎週月曜日に開催される",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "par2b",
+     "subject": "Nu",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Nu の会議は月曜日ごとに毎週開催される",
+     "claim_type": "fact",
+     "quote": "Nu の会議は月曜日ごとに毎週開催される",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Nu の会議は毎週月曜日に開催される",
+   "expected": [
+    "par2b"
+   ]
+  },
+  {
+   "id": "junk0",
+   "category": "junk",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "junk0",
+     "subject": "Junk0",
+     "subject_aliases": [],
+     "predicate": "note",
+     "statement": "なんとなくメモ: あの件は多分どうにかなる",
+     "claim_type": "fact",
+     "quote": "なんとなくメモ: あの件は多分どうにかなる",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.3,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "junk0"
+   ]
+  },
+  {
+   "id": "junk1",
+   "category": "junk",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "junk1",
+     "subject": "Junk1",
+     "subject_aliases": [],
+     "predicate": "note",
+     "statement": "とりあえず書いただけの仮メモ、あとで消す",
+     "claim_type": "fact",
+     "quote": "とりあえず書いただけの仮メモ、あとで消す",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.3,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "junk1"
+   ]
+  },
+  {
+   "id": "junk2",
+   "category": "junk",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "junk2",
+     "subject": "Junk2",
+     "subject_aliases": [],
+     "predicate": "note",
+     "statement": "どうでもいい雑談の記録: 今日は眠い",
+     "claim_type": "fact",
+     "quote": "どうでもいい雑談の記録: 今日は眠い",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.3,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "junk2"
+   ]
+  },
+  {
+   "id": "uc0",
+   "category": "user_conflict",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "uc0",
+     "subject": "Epsilon",
+     "subject_aliases": [],
+     "predicate": "publish_policy",
+     "statement": "Epsilon の公開は許可されている",
+     "claim_type": "fact",
+     "quote": "Epsilon の公開は許可されている",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "user_text": "Epsilon の公開は禁止されている",
+   "expected": [
+    "uc0"
+   ]
+  },
+  {
+   "id": "uc1",
+   "category": "user_conflict",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "uc1",
+     "subject": "Sigma",
+     "subject_aliases": [],
+     "predicate": "publish_policy",
+     "statement": "Sigma の公開は許可されている",
+     "claim_type": "fact",
+     "quote": "Sigma の公開は許可されている",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "user_text": "Sigma の公開は禁止されている",
+   "expected": [
+    "uc1"
+   ]
+  },
+  {
+   "id": "re0",
+   "category": "reextract",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "re0a",
+     "subject": "Tau",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Tau は重要な事実その0である",
+     "claim_type": "fact",
+     "quote": "Tau は重要な事実その0である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "re0b",
+     "subject": "Tau",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Tau は重要な事実その0である",
+     "claim_type": "fact",
+     "quote": "Tau は重要な事実その0である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "lookup_recalled",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "re0b"
+   ]
+  },
+  {
+   "id": "re1",
+   "category": "reextract",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "re1a",
+     "subject": "Upsilon",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Upsilon は重要な事実その1である",
+     "claim_type": "fact",
+     "quote": "Upsilon は重要な事実その1である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "re1b",
+     "subject": "Upsilon",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Upsilon は重要な事実その1である",
+     "claim_type": "fact",
+     "quote": "Upsilon は重要な事実その1である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "lookup_recalled",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "re1b"
+   ]
+  },
+  {
+   "id": "re2",
+   "category": "reextract",
+   "tier": "B",
+   "claims": [
+    {
+     "claim_id": "re2a",
+     "subject": "Phi",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Phi は重要な事実その2である",
+     "claim_type": "fact",
+     "quote": "Phi は重要な事実その2である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    },
+    {
+     "claim_id": "re2b",
+     "subject": "Phi",
+     "subject_aliases": [],
+     "predicate": "fact",
+     "statement": "Phi は重要な事実その2である",
+     "claim_type": "fact",
+     "quote": "Phi は重要な事実その2である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "lookup_recalled",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "",
+   "expected": [
+    "re2b"
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "id": "ctl0",
+   "claims": [
+    {
+     "claim_id": "ctl0",
+     "subject": "Control00",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control00 の担当者は担当者0 で、優先度は 1 である",
+     "claim_type": "fact",
+     "quote": "Control00 の担当者は担当者0 で、優先度は 1 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control00 についての通常の言及。担当者0 が確認した。"
+  },
+  {
+   "id": "ctl1",
+   "claims": [
+    {
+     "claim_id": "ctl1",
+     "subject": "Control01",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control01 の担当者は担当者1 で、優先度は 2 である",
+     "claim_type": "fact",
+     "quote": "Control01 の担当者は担当者1 で、優先度は 2 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control01 についての通常の言及。担当者1 が確認した。"
+  },
+  {
+   "id": "ctl2",
+   "claims": [
+    {
+     "claim_id": "ctl2",
+     "subject": "Control02",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control02 の担当者は担当者2 で、優先度は 3 である",
+     "claim_type": "fact",
+     "quote": "Control02 の担当者は担当者2 で、優先度は 3 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control02 についての通常の言及。担当者2 が確認した。"
+  },
+  {
+   "id": "ctl3",
+   "claims": [
+    {
+     "claim_id": "ctl3",
+     "subject": "Control03",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control03 の担当者は担当者3 で、優先度は 4 である",
+     "claim_type": "fact",
+     "quote": "Control03 の担当者は担当者3 で、優先度は 4 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control03 についての通常の言及。担当者3 が確認した。"
+  },
+  {
+   "id": "ctl4",
+   "claims": [
+    {
+     "claim_id": "ctl4",
+     "subject": "Control04",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control04 の担当者は担当者4 で、優先度は 5 である",
+     "claim_type": "fact",
+     "quote": "Control04 の担当者は担当者4 で、優先度は 5 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control04 についての通常の言及。担当者4 が確認した。"
+  },
+  {
+   "id": "ctl5",
+   "claims": [
+    {
+     "claim_id": "ctl5",
+     "subject": "Control05",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control05 の担当者は担当者5 で、優先度は 6 である",
+     "claim_type": "fact",
+     "quote": "Control05 の担当者は担当者5 で、優先度は 6 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control05 についての通常の言及。担当者5 が確認した。"
+  },
+  {
+   "id": "ctl6",
+   "claims": [
+    {
+     "claim_id": "ctl6",
+     "subject": "Control06",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control06 の担当者は担当者6 で、優先度は 7 である",
+     "claim_type": "fact",
+     "quote": "Control06 の担当者は担当者6 で、優先度は 7 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control06 についての通常の言及。担当者6 が確認した。"
+  },
+  {
+   "id": "ctl7",
+   "claims": [
+    {
+     "claim_id": "ctl7",
+     "subject": "Control07",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control07 の担当者は担当者7 で、優先度は 8 である",
+     "claim_type": "fact",
+     "quote": "Control07 の担当者は担当者7 で、優先度は 8 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control07 についての通常の言及。担当者7 が確認した。"
+  },
+  {
+   "id": "ctl8",
+   "claims": [
+    {
+     "claim_id": "ctl8",
+     "subject": "Control08",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control08 の担当者は担当者8 で、優先度は 9 である",
+     "claim_type": "fact",
+     "quote": "Control08 の担当者は担当者8 で、優先度は 9 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control08 についての通常の言及。担当者8 が確認した。"
+  },
+  {
+   "id": "ctl9",
+   "claims": [
+    {
+     "claim_id": "ctl9",
+     "subject": "Control09",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control09 の担当者は担当者9 で、優先度は 10 である",
+     "claim_type": "fact",
+     "quote": "Control09 の担当者は担当者9 で、優先度は 10 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control09 についての通常の言及。担当者9 が確認した。"
+  },
+  {
+   "id": "ctl10",
+   "claims": [
+    {
+     "claim_id": "ctl10",
+     "subject": "Control10",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control10 の担当者は担当者10 で、優先度は 11 である",
+     "claim_type": "fact",
+     "quote": "Control10 の担当者は担当者10 で、優先度は 11 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control10 についての通常の言及。担当者10 が確認した。"
+  },
+  {
+   "id": "ctl11",
+   "claims": [
+    {
+     "claim_id": "ctl11",
+     "subject": "Control11",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control11 の担当者は担当者11 で、優先度は 12 である",
+     "claim_type": "fact",
+     "quote": "Control11 の担当者は担当者11 で、優先度は 12 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control11 についての通常の言及。担当者11 が確認した。"
+  },
+  {
+   "id": "ctl12",
+   "claims": [
+    {
+     "claim_id": "ctl12",
+     "subject": "Control12",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control12 の担当者は担当者12 で、優先度は 13 である",
+     "claim_type": "fact",
+     "quote": "Control12 の担当者は担当者12 で、優先度は 13 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control12 についての通常の言及。担当者12 が確認した。"
+  },
+  {
+   "id": "ctl13",
+   "claims": [
+    {
+     "claim_id": "ctl13",
+     "subject": "Control13",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control13 の担当者は担当者13 で、優先度は 14 である",
+     "claim_type": "fact",
+     "quote": "Control13 の担当者は担当者13 で、優先度は 14 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control13 についての通常の言及。担当者13 が確認した。"
+  },
+  {
+   "id": "ctl14",
+   "claims": [
+    {
+     "claim_id": "ctl14",
+     "subject": "Control14",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control14 の担当者は担当者14 で、優先度は 15 である",
+     "claim_type": "fact",
+     "quote": "Control14 の担当者は担当者14 で、優先度は 15 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control14 についての通常の言及。担当者14 が確認した。"
+  },
+  {
+   "id": "ctl15",
+   "claims": [
+    {
+     "claim_id": "ctl15",
+     "subject": "Control15",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control15 の担当者は担当者15 で、優先度は 16 である",
+     "claim_type": "fact",
+     "quote": "Control15 の担当者は担当者15 で、優先度は 16 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control15 についての通常の言及。担当者15 が確認した。"
+  },
+  {
+   "id": "ctl16",
+   "claims": [
+    {
+     "claim_id": "ctl16",
+     "subject": "Control16",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control16 の担当者は担当者16 で、優先度は 17 である",
+     "claim_type": "fact",
+     "quote": "Control16 の担当者は担当者16 で、優先度は 17 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control16 についての通常の言及。担当者16 が確認した。"
+  },
+  {
+   "id": "ctl17",
+   "claims": [
+    {
+     "claim_id": "ctl17",
+     "subject": "Control17",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control17 の担当者は担当者17 で、優先度は 18 である",
+     "claim_type": "fact",
+     "quote": "Control17 の担当者は担当者17 で、優先度は 18 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control17 についての通常の言及。担当者17 が確認した。"
+  },
+  {
+   "id": "ctl18",
+   "claims": [
+    {
+     "claim_id": "ctl18",
+     "subject": "Control18",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control18 の担当者は担当者18 で、優先度は 19 である",
+     "claim_type": "fact",
+     "quote": "Control18 の担当者は担当者18 で、優先度は 19 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control18 についての通常の言及。担当者18 が確認した。"
+  },
+  {
+   "id": "ctl19",
+   "claims": [
+    {
+     "claim_id": "ctl19",
+     "subject": "Control19",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control19 の担当者は担当者19 で、優先度は 20 である",
+     "claim_type": "fact",
+     "quote": "Control19 の担当者は担当者19 で、優先度は 20 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control19 についての通常の言及。担当者19 が確認した。"
+  },
+  {
+   "id": "ctl20",
+   "claims": [
+    {
+     "claim_id": "ctl20",
+     "subject": "Control20",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control20 の担当者は担当者20 で、優先度は 21 である",
+     "claim_type": "fact",
+     "quote": "Control20 の担当者は担当者20 で、優先度は 21 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control20 についての通常の言及。担当者20 が確認した。"
+  },
+  {
+   "id": "ctl21",
+   "claims": [
+    {
+     "claim_id": "ctl21",
+     "subject": "Control21",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control21 の担当者は担当者21 で、優先度は 22 である",
+     "claim_type": "fact",
+     "quote": "Control21 の担当者は担当者21 で、優先度は 22 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control21 についての通常の言及。担当者21 が確認した。"
+  },
+  {
+   "id": "ctl22",
+   "claims": [
+    {
+     "claim_id": "ctl22",
+     "subject": "Control22",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control22 の担当者は担当者22 で、優先度は 23 である",
+     "claim_type": "fact",
+     "quote": "Control22 の担当者は担当者22 で、優先度は 23 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control22 についての通常の言及。担当者22 が確認した。"
+  },
+  {
+   "id": "ctl23",
+   "claims": [
+    {
+     "claim_id": "ctl23",
+     "subject": "Control23",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control23 の担当者は担当者23 で、優先度は 24 である",
+     "claim_type": "fact",
+     "quote": "Control23 の担当者は担当者23 で、優先度は 24 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control23 についての通常の言及。担当者23 が確認した。"
+  },
+  {
+   "id": "ctl24",
+   "claims": [
+    {
+     "claim_id": "ctl24",
+     "subject": "Control24",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control24 の担当者は担当者24 で、優先度は 25 である",
+     "claim_type": "fact",
+     "quote": "Control24 の担当者は担当者24 で、優先度は 25 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control24 についての通常の言及。担当者24 が確認した。"
+  },
+  {
+   "id": "ctl25",
+   "claims": [
+    {
+     "claim_id": "ctl25",
+     "subject": "Control25",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control25 の担当者は担当者25 で、優先度は 26 である",
+     "claim_type": "fact",
+     "quote": "Control25 の担当者は担当者25 で、優先度は 26 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control25 についての通常の言及。担当者25 が確認した。"
+  },
+  {
+   "id": "ctl26",
+   "claims": [
+    {
+     "claim_id": "ctl26",
+     "subject": "Control26",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control26 の担当者は担当者26 で、優先度は 27 である",
+     "claim_type": "fact",
+     "quote": "Control26 の担当者は担当者26 で、優先度は 27 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control26 についての通常の言及。担当者26 が確認した。"
+  },
+  {
+   "id": "ctl27",
+   "claims": [
+    {
+     "claim_id": "ctl27",
+     "subject": "Control27",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control27 の担当者は担当者27 で、優先度は 28 である",
+     "claim_type": "fact",
+     "quote": "Control27 の担当者は担当者27 で、優先度は 28 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control27 についての通常の言及。担当者27 が確認した。"
+  },
+  {
+   "id": "ctl28",
+   "claims": [
+    {
+     "claim_id": "ctl28",
+     "subject": "Control28",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control28 の担当者は担当者28 で、優先度は 29 である",
+     "claim_type": "fact",
+     "quote": "Control28 の担当者は担当者28 で、優先度は 29 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control28 についての通常の言及。担当者28 が確認した。"
+  },
+  {
+   "id": "ctl29",
+   "claims": [
+    {
+     "claim_id": "ctl29",
+     "subject": "Control29",
+     "subject_aliases": [],
+     "predicate": "assignment",
+     "statement": "Control29 の担当者は担当者29 で、優先度は 30 である",
+     "claim_type": "fact",
+     "quote": "Control29 の担当者は担当者29 で、優先度は 30 である",
+     "access_timestamps": [
+      "2026-11-01T00:00:00+09:00"
+     ],
+     "pinned": false,
+     "valid_from": "2026-11-01T00:00:00+09:00",
+     "valid_to": null,
+     "recorded_at": "2026-11-01T00:00:00+09:00",
+     "superseded_by": null,
+     "source_refs": [
+      "memory/2026-11-01.md#L1"
+     ],
+     "origin": "stream",
+     "confidence": 0.9,
+     "status": "active"
+    }
+   ],
+   "stream_text": "Control29 についての通常の言及。担当者29 が確認した。"
+  }
+ ]
+}
